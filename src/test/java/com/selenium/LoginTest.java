@@ -93,5 +93,20 @@ public class LoginTest {
             mensaje
         );
     }
+    @Test
+    public void loginCamposVacios() {
+
+        driver.findElement(By.id("loginBtn"))
+              .click();
+
+        String mensaje = driver
+            .findElement(By.id("mensaje"))
+            .getText();
+
+        assertEquals(
+            "Todos los campos son obligatorios",
+            mensaje
+        );
+    }
 
 }
