@@ -37,14 +37,14 @@ public class LoginTest {
 
         driver.get(ruta);
     }
-/*
+
     @AfterEach
     public void cerrar() {
         if (driver != null) {
             driver.quit();
         }
     }
-*/    
+
     @Test
     public void comprobarConfiguracion() {
 
