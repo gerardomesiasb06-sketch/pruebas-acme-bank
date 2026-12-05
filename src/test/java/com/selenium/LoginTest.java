@@ -73,7 +73,13 @@ public class LoginTest {
     }
     
     @Test
-    public void loginCamposVacios() {
+    public void loginCredencialesInvalidas() {
+
+        driver.findElement(By.id("username"))
+              .sendKeys("usuarioincorrecto");
+
+        driver.findElement(By.id("password"))
+              .sendKeys("99999");
 
         driver.findElement(By.id("loginBtn"))
               .click();
@@ -83,7 +89,7 @@ public class LoginTest {
             .getText();
 
         assertEquals(
-            "Todos los campos son obligatorios",
+            "Credenciales inválidas",
             mensaje
         );
     }
